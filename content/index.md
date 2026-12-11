@@ -1,6 +1,3 @@
 ---
-title: Welcome to Quartz
+title: 이서치의 책들
 ---
-
-This is a blank Quartz installation.
-See the [documentation](https://quartz.jzhao.xyz) for how to get started.

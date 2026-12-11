@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=./quartz/plugins/quartz-plugins.schema.json
 configuration:
-  pageTitle: 북가든
+  pageTitle: 이서치의 책들
   pageTitleSuffix: ""
   enableSPA: true
   enablePopovers: true
