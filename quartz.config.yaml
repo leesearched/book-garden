@@ -16,8 +16,14 @@ configuration:
     fontOrigin: googleFonts
     cdnCaching: true
     typography:
-      header: Schibsted Grotesk
-      body: Source Sans Pro
+      header:
+        name: Noto Sans KR
+        weights: [500, 700]
+        includeItalic: false
+      body:
+        name: Noto Sans KR
+        weights: [500, 600, 700]
+        includeItalic: false
       code: IBM Plex Mono
     colors:
       lightMode:
@@ -110,6 +116,17 @@ plugins:
     order: 92
   - source: github:quartz-community/fonts
     enabled: true
+    options:
+      fontOrigin: googleFonts
+      header:
+        name: Noto Sans KR
+        weights: [500, 700]
+        includeItalic: false
+      body:
+        name: Noto Sans KR
+        weights: [500, 600, 700]
+        includeItalic: false
+      code: IBM Plex Mono
   - source: github:quartz-community/remove-draft
     enabled: true
   - source: github:quartz-community/explicit-publish
