@@ -3,7 +3,6 @@ filters:
   and:
     - file.inFolder("책책책")
     - file.ext == "md"
-    - file.name != "책_index"
     - file.name != "index"
 properties:
   file.name:

@@ -1,16 +1,15 @@
 ```base
 filters:
   and:
-    - file.inFolder("게임")
+    - file.inFolder("영화와 드라마")
     - file.ext == "md"
-    - file.name != "게임_index"
     - file.name != "index"
 properties:
   file.name:
-    displayName: 게임
+    displayName: 작품
 views:
   - type: table
-    name: 해 본 게임
+    name: 본 영화와 드라마
     order:
       - file.name
       - 종류

@@ -6,3 +6,8 @@
 body {
   font-weight: 500;
 }
+
+// 폴더 index.md에 base 표가 있으면, 같은 페이지의 자동 폴더 목록은 숨긴다(표와 겹치므로)
+body:has(article .bases-inline) .page-listing {
+  display: none;
+}
