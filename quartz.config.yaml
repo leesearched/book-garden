@@ -246,6 +246,12 @@ plugins:
     options:
       includeAll: false
       includedProperties:
+        - 종류
+        - 글쓴이
+        - 옮긴이
+        - 출판사
+        - 출판연도
+        - 분야
         - description
         - tags
         - aliases
