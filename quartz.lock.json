@@ -148,8 +148,8 @@
     "graph": {
       "source": "github:quartz-community/graph",
       "resolved": "https://github.com/quartz-community/graph.git",
-      "commit": "46f0ba1c3c0cc484697572e7bcf315fa384d80d2",
-      "installedAt": "2026-06-23T15:04:16.928Z"
+      "commit": "cc986a6dd10fa4a04beeb30f7eb2992183c70d6a",
+      "installedAt": "2026-12-13T14:55:09.176Z"
     },
     "hard-line-breaks": {
       "source": "github:quartz-community/hard-line-breaks",
